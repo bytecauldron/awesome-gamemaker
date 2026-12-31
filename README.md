@@ -286,6 +286,7 @@ Things that work with project files or GameMaker itself rather than being someth
 - [conveyorbelt](https://github.com/imissmyfriends/conveyorbelt) - Similar to ASESync. Export Aseprite files to GameMaker sprites.
 - [Collage](https://github.com/tabularelf/Collage) - Texture page builder and image manager. Mimics GameMaker's texture page packing while offering higher flexibility.
 - [GM Animate](https://github.com/KormexGit/GM-Animate) - Sprite animation manager.
+- [SpriteAI Sprite Sheet Maker](https://spriteai.io/sprite-sheet-maker) - Packs numbered PNG frames into a single row for GameMaker strip imports, sorting frame 2 before frame 10.
 
 ## Audio
 
